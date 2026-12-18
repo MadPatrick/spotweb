@@ -2564,3 +2564,14 @@ msgstr "Deze pagina is verlopen, laad hem opnieuw en probeer het nog eens."
 
 msgid "Invalid encryption setting"
 msgstr "Ongeldige versleutelingsinstelling"
+
+#: SABnzbd controls
+msgid "none"
+msgstr "geen"
+
+msgid "Speed limit unit"
+msgstr "Eenheid snelheidslimiet"
+
+msgid "Password SABnzbd needs to unpack this download (optional)"
+msgstr "Wachtwoord dat SABnzbd nodig heeft om deze download uit te pakken (optioneel)"
+
